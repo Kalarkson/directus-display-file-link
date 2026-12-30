@@ -10,5 +10,4 @@ export default defineDisplay({
 	options: null,
 	types: ['uuid', 'string', 'integer', 'bigInteger', 'json', 'alias'],
 	localTypes: ['file', 'm2o', 'standard'],
-	fields: ['id', 'title', 'filename_download'],
 });
